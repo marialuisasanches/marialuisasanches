@@ -22,7 +22,7 @@
 
 ### Hi, I'm Maria
 
-Full-Stack Developer focused on applied AI. I build interfaces and APIs with React, TypeScript, Node.js and PostgreSQL, plus AI agents and LLM-powered features for real business workflows. Currently at **DNA Sistemas**, a commercial automation company, where I started as an intern and now work as an **AI Agents Developer | Junior Full-Stack**.
+Full-Stack Developer focused on applied AI. I build interfaces and APIs with React, TypeScript, Node.js and PostgreSQL, plus AI agents and LLM-powered features for real business workflows. Currently at **DNA Sistemas**, a commercial automation company, where I started as an intern and now work as an **AI Developer | Full-Stack**.
 
 I'm also a Scientific Initiation researcher at **IFF**, in partnership with **SEPOL/RJ**, applying NLP and LLMs (BERTimbau) to forensic document analysis, a project with real-world use in public safety. At IFF I'm also building a **Socratic AI tutor** that runs on a local LLM, focused on privacy and offline access.
 

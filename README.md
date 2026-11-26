@@ -2,7 +2,7 @@
 
 <h1>Maria Luisa Sanches</h1>
 
-<code>AI Agents Developer · Full-Stack</code>
+<code>AI Developer · Full-Stack</code>
 
 <br/><br/>
 
